@@ -56,6 +56,7 @@ const Menu = () =>
                     {
                         MenuData.map((menu) => (
                             <motion.div 
+                            key={menu.id}
                             variants={FadeLeft(menu.delay)}
                             initial="hidden"
                             whileInView={"visible"}

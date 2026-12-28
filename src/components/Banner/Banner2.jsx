@@ -20,7 +20,7 @@ const Banner2 = () =>
                         initial="hidden"
                         whileInView="visible"
                         viewport={{once : true}}
-                        className="text-3xl lg:text-6xl font-bold uppercase">Brand Info</motion.h1>
+                        className="text-3xl lg:text-6xl font-bold uppercase">Online Fruit Store</motion.h1>
 
                         <motion.p
                         variants={FadeUp(0.7)}
@@ -46,7 +46,7 @@ const Banner2 = () =>
                         animate="visible"
                         className='flex justify-center md:justify-start'>
                             <button className='primary-btn '>
-                                Learn More
+                                Download App
                             </button>
                         </motion.div>
                     </div>
@@ -58,7 +58,7 @@ const Banner2 = () =>
                     whileInView={{opacity : 1, x : 0, rotate : 0}}
                     transition={{ duration: 1, delay : 0.2}}
                     viewport={{once : true}}
-                    src={BannerPng} alt="" className="w-75 md:max-w-100 h-full object-cover drop-shadow"/>
+                    src={BannerPng} alt="" className="w-87.5 md:max-w-125 h-full object-cover drop-shadow"/>
                 </div>
                 
             </div>

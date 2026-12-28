@@ -13,7 +13,7 @@ const bgStyle = {
 
 const Banner3 = () => {
   return (
-    <section className="">
+    <section className="container mb-12">
 
             <div
             style={bgStyle}
@@ -21,7 +21,7 @@ const Banner3 = () => {
                 {/* Blank Div Image  */}
                 <div>
 
-                </div>
+                </div>  
 
                 {/* Brand Info  */}
                 <div className="flex flex-col justify-center">
@@ -31,7 +31,7 @@ const Banner3 = () => {
                         initial="hidden"
                         whileInView="visible"
                         viewport={{once : true}}
-                        className="text-3xl lg:text-6xl font-bold uppercase">Brand Info</motion.h1>
+                        className="text-3xl lg:text-6xl font-bold uppercase">Get Fresh Fruits Today</motion.h1>
 
                         <motion.p
                         variants={FadeLeft(0.7)}
