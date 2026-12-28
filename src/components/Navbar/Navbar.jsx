@@ -2,7 +2,7 @@ import React, { useState } from 'react'
 import { FaLeaf } from "react-icons/fa"
 import { MdOutlineShoppingCart , MdMenu} from "react-icons/md"
 import ResponsiveMenu from './ResponsiveMenu'
-
+import { motion } from "framer-motion"
 
 const NavbarMenu = [
     {
@@ -39,7 +39,11 @@ const Navbar = () => {
 
     <nav>
 
-        <div className='container flex justify-between items-center py-4 md:pt-4'>
+        <motion.div 
+        initial={{opacity: 0}}
+        animate={{opacity: 1}}
+        transition={{duration: 0.5, delay: 0.5}}
+        className='container flex justify-between items-center py-4 md:pt-4'>
 
 
 
@@ -73,7 +77,7 @@ const Navbar = () => {
             <div className='md:hidden' onClick={() => setOpen(!open)}>
                 <MdMenu className="text-4xl"/>
             </div>
-        </div>
+        </motion.div>
     </nav>
 
     {/* Mobile Menu section  */}
