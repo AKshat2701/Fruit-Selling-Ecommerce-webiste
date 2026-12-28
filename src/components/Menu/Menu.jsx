@@ -51,8 +51,7 @@ const Menu = () =>
                 className="text-2xl font-bold text-left pb-10">Our Menu</h1>
 
                 <div
-                // variants={FadeLeft(Menu.delay)}
-                // initial = "hidden"
+                
                 className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
                     {
                         MenuData.map((menu) => (
@@ -60,6 +59,7 @@ const Menu = () =>
                             variants={FadeLeft(menu.delay)}
                             initial="hidden"
                             whileInView={"visible"}
+                            whileHover={{scale: 1.1 }}
                             className="bg-white rounded-3xl px-4 py-2 shadow-[0_0_22px_0_rgba(0,0,0,0.15)] flex flex-row justify-around items-center gap-3">
                                 <img src={menu.img} alt="" className="w-15 mb-4 scale-110 transform -translate-y-6"/>
 
