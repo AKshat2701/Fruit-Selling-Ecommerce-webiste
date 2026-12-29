@@ -28,7 +28,7 @@ const Banner2 = () =>
                         whileInView="visible"
                         viewport={{once : true }}
                         >
-                            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Non debitis corrupti quos consequatur accusantium minus, veritatis officia aliquid, aspernatur illo totam alias at repudiandae, nulla voluptate. Inventore esse consectetur cumque.
+                            Discover a convenient way to shop for your favourite fruits from the comfort of your home. Our online fruit store brings you a wide variety of fresh, organic, and handpicked fruits at affordable prices, ensuring quality and freshness with every order.
                         </motion.p>
                         <motion.p
                         variants={FadeUp(0.9)}
@@ -36,7 +36,7 @@ const Banner2 = () =>
                         whileInView="visible"
                         viewport={{once : true }}
                         >
-                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Assumenda, saepe esse voluptatum, ut earum iure cupiditate impedit iste delectus, aperiam facere. Veritatis provident, eveniet excepturi eos nesciunt delectus pariatur id!
+                            We make healthy shopping easier with a simple ordering experience, carefully selected produce, and reliable home delivery. Enjoy nature's goodness delivered straight to your doorstep.
                         </motion.p>
 
                         {/* Button section  */}

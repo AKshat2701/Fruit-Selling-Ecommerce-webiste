@@ -39,7 +39,7 @@ const Banner3 = () => {
                         whileInView="visible"
                         viewport={{once : true }}
                         >
-                            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Non debitis corrupti quos consequatur accusantium minus, veritatis officia aliquid, aspernatur illo totam alias at repudiandae, nulla voluptate. Inventore esse consectetur cumque.
+                            Enjoy the goodness of fresh, naturally grown fruits delivered straight to your doorstep. Explore our wide selection of delicious and nutritious fruits, carefully picked to bring you the best quality at affordable prices. Make healthy choices every day with freshness you can trust.
                         </motion.p>
                         
 

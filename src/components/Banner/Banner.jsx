@@ -35,7 +35,7 @@ const Banner = () =>
                         whileInView="visible"
                         viewport={{once : true }}
                         >
-                            Lorem ipsum, dolor sit amet consectetur adipisicing elit. Non debitis corrupti quos consequatur accusantium minus, veritatis officia aliquid, aspernatur illo totam alias at repudiandae, nulla voluptate. Inventore esse consectetur cumque.
+                            We are committed to bringing nature's freshness straight to your doorstep. Our brand offers a wide selection of fresh, organic, and naturally grown fruits at affordable prices. We believe everyone deserves access to healthy, high-quality produce without paying a premium. From carefully selected farms to your home, we ensure freshness, quality, and great taste in every bite..
                         </motion.p>
                         <motion.p
                         variants={FadeUp(0.9)}
@@ -43,7 +43,7 @@ const Banner = () =>
                         whileInView="visible"
                         viewport={{once : true }}
                         >
-                            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Assumenda, saepe esse voluptatum, ut earum iure cupiditate impedit iste delectus, aperiam facere. Veritatis provident, eveniet excepturi eos nesciunt delectus pariatur id!
+                            Our mission is to make healthy eating simple and accessible for everyone. We carefully select our fruits to ensure quality, freshness, and natural goodness in every delivery. With a focus on customer satisfaction and fair pricing, we aim to make every shopping experience fresh, easy, and enjoyable.
                         </motion.p>
 
                         {/* Button section  */}
